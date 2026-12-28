@@ -22,14 +22,14 @@
     "@prisma/adapter-pg": "^7.9.1",
     "@prisma/client": "7.10.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.72.0",
-    "next": "^16.4.6",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
     "next-auth": "^4.24.15",
     "pg": "^8.23.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "tailwind-merge": "^3.6.0",
-    "zustand": "^5.1.0"
+    "tailwind-merge": "^3.7.3",
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
